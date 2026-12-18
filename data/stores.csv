@@ -1,0 +1,21 @@
+StoreID,StoreName,Region,City,StoreType,SqFt,OpenedYear
+S001,Seattle Outlet,West,Seattle,Outlet,7763,2009
+S002,Portland Standard,West,Portland,Standard,12144,2016
+S003,San Jose Outlet,West,San Jose,Outlet,8264,2015
+S004,Phoenix Standard,West,Phoenix,Standard,14619,2010
+S005,Chicago Standard,Midwest,Chicago,Standard,14672,2019
+S006,Columbus Standard,Midwest,Columbus,Standard,15477,2021
+S007,Minneapolis Outlet,Midwest,Minneapolis,Outlet,10553,2021
+S008,Minneapolis Standard,Midwest,Minneapolis,Standard,14931,2009
+S009,Boston Outlet,Northeast,Boston,Outlet,9487,2017
+S010,Boston Flagship,Northeast,Boston,Flagship,28714,2011
+S011,Newark Flagship,Northeast,Newark,Flagship,30271,2018
+S012,Newark Outlet,Northeast,Newark,Outlet,11217,2021
+S013,Pittsburgh Outlet,Northeast,Pittsburgh,Outlet,8383,2020
+S014,Pittsburgh Standard,Northeast,Pittsburgh,Standard,12070,2013
+S015,Austin Standard,South,Austin,Standard,15946,2020
+S016,Austin Outlet,South,Austin,Outlet,10358,2011
+S017,Atlanta Standard,South,Atlanta,Standard,16281,2018
+S018,Nashville Outlet,South,Nashville,Outlet,8420,2021
+S019,Tampa Standard,South,Tampa,Standard,14804,2020
+S020,Tampa Outlet,South,Tampa,Outlet,7744,2011

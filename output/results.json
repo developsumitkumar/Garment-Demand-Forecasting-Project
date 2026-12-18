@@ -1,0 +1,1132 @@
+{
+  "census": {
+    "source": "U.S. Census Bureau, Advance Monthly Retail Trade Survey, clothing and clothing accessory stores, not seasonally adjusted. FRED series RSCCASN. Millions of dollars.",
+    "study_window": "2023-01 to 2025-12",
+    "n_months": 36,
+    "holdout": "2026-01 to 2026-11",
+    "estimation_window": "2016-01 to 2025-12",
+    "mean_monthly": 24087.1,
+    "min_month": {
+      "month": "2024-01",
+      "value": 17405.0
+    },
+    "max_month": {
+      "month": "2025-12",
+      "value": 39105.0
+    },
+    "cv_percent": 20.48,
+    "annual_totals": {
+      "2023": 282050.0,
+      "2024": 285191.0,
+      "2025": 299896.0
+    },
+    "yoy_2024": 1.11,
+    "yoy_2025": 5.16,
+    "three_year_change": 6.33,
+    "jan_nov_totals": {
+      "2023": 244797.0,
+      "2024": 248095.0,
+      "2025": 260791.0,
+      "2026": 273867.0
+    },
+    "jan_nov_2026_vs_2025": 5.01,
+    "seasonal_index": {
+      "January": 73.6,
+      "February": 80.4,
+      "March": 95.0,
+      "April": 93.2,
+      "May": 103.9,
+      "June": 95.0,
+      "July": 98.3,
+      "August": 104.6,
+      "September": 89.5,
+      "October": 96.0,
+      "November": 113.4,
+      "December": 157.0
+    },
+    "peak_month_name": "December",
+    "trough_month_name": "January",
+    "peak_index": 157.0,
+    "trough_index": 73.6,
+    "peak_vs_trough": 2.13,
+    "december_vs_average": 57.0,
+    "top3_months": [
+      {
+        "month": "December",
+        "index": 157.0
+      },
+      {
+        "month": "November",
+        "index": 113.4
+      },
+      {
+        "month": "August",
+        "index": 104.6
+      }
+    ],
+    "bottom3_months": [
+      {
+        "month": "January",
+        "index": 73.6
+      },
+      {
+        "month": "February",
+        "index": 80.4
+      },
+      {
+        "month": "September",
+        "index": 89.5
+      }
+    ],
+    "month_regression": {
+      "r_squared": 0.975,
+      "adj_r_squared": 0.964,
+      "f_stat": 85.8,
+      "f_pvalue": 1.6648355636565238e-16,
+      "df_model": 11,
+      "df_resid": 24
+    },
+    "adf_level": {
+      "stat": -1.332,
+      "pvalue": 0.6143254243795463,
+      "lags": 13
+    },
+    "adf_seasonal_diff": {
+      "stat": -3.168,
+      "pvalue": 0.021891383898728137,
+      "lags": 13
+    },
+    "scores": {
+      "seasonal_naive": {
+        "label": "Seasonal naive",
+        "aic_through_2025": null,
+        "MAE": 1188.7,
+        "RMSE": 1211.9,
+        "MAPE": 4.88
+      },
+      "holt_winters_additive": {
+        "label": "Holt-Winters, additive season",
+        "aic_through_2025": 1821.8,
+        "MAE": 1167.6,
+        "RMSE": 1308.5,
+        "MAPE": 4.91
+      },
+      "holt_winters_multiplicative": {
+        "label": "Holt-Winters, multiplicative season",
+        "aic_through_2025": 1815.5,
+        "MAE": 1230.3,
+        "RMSE": 1354.3,
+        "MAPE": 4.78
+      },
+      "sarima": {
+        "label": "SARIMA(0, 1, 1)x(1, 1, 1, 12)",
+        "aic_through_2025": 1705.0,
+        "MAE": 300.2,
+        "RMSE": 360.8,
+        "MAPE": 1.26
+      }
+    },
+    "winner": "sarima",
+    "winner_label": "SARIMA(0, 1, 1)x(1, 1, 1, 12)",
+    "sarima_order": [
+      0,
+      1,
+      1
+    ],
+    "sarima_seasonal_order": [
+      1,
+      1,
+      1,
+      12
+    ],
+    "sarima_aic_top3": [
+      {
+        "order": [
+          0,
+          1,
+          1
+        ],
+        "seasonal": [
+          1,
+          1,
+          1,
+          12
+        ],
+        "aic": 1705.0
+      },
+      {
+        "order": [
+          1,
+          1,
+          1
+        ],
+        "seasonal": [
+          0,
+          1,
+          1,
+          12
+        ],
+        "aic": 1708.5
+      },
+      {
+        "order": [
+          1,
+          1,
+          1
+        ],
+        "seasonal": [
+          1,
+          1,
+          1,
+          12
+        ],
+        "aic": 1712.6
+      }
+    ],
+    "ljung_box": {
+      "lag12_stat": 5.99,
+      "lag12_pvalue": 0.9165517386813843,
+      "lag24_stat": 11.07,
+      "lag24_pvalue": 0.9884966122272626
+    },
+    "short_window_hw_scores": {
+      "MAE": 1047.5,
+      "RMSE": 1082.9,
+      "MAPE": 4.27
+    },
+    "planning": [
+      {
+        "month": "2026-12",
+        "point": 40157.2,
+        "low80": 37493.1,
+        "high80": 42821.4
+      },
+      {
+        "month": "2027-01",
+        "point": 20832.5,
+        "low80": 16248.5,
+        "high80": 25416.5
+      },
+      {
+        "month": "2027-02",
+        "point": 22314.9,
+        "low80": 16404.8,
+        "high80": 28225.0
+      },
+      {
+        "month": "2027-03",
+        "point": 26219.8,
+        "low80": 19230.9,
+        "high80": 33208.6
+      },
+      {
+        "month": "2027-04",
+        "point": 25716.8,
+        "low80": 17794.6,
+        "high80": 33638.9
+      },
+      {
+        "month": "2027-05",
+        "point": 28683.4,
+        "low80": 19927.0,
+        "high80": 37439.9
+      },
+      {
+        "month": "2027-06",
+        "point": 26122.8,
+        "low80": 16604.8,
+        "high80": 35640.7
+      },
+      {
+        "month": "2027-07",
+        "point": 27433.8,
+        "low80": 17211.0,
+        "high80": 37656.7
+      },
+      {
+        "month": "2027-08",
+        "point": 28773.9,
+        "low80": 17891.7,
+        "high80": 39656.1
+      },
+      {
+        "month": "2027-09",
+        "point": 24957.4,
+        "low80": 13453.6,
+        "high80": 36461.3
+      },
+      {
+        "month": "2027-10",
+        "point": 26976.6,
+        "low80": 14883.1,
+        "high80": 39070.1
+      },
+      {
+        "month": "2027-11",
+        "point": 31197.0,
+        "low80": 18541.2,
+        "high80": 43852.7
+      }
+    ],
+    "planning_total": 329386.2,
+    "interval_note": "Point forecast and 80 percent band are from the same SARIMA specification, refit through November 2026.",
+    "holdout_detail": [
+      {
+        "month": "2026-01",
+        "actual": 19222.0,
+        "seasonal_naive": 18203.0,
+        "holt_winters_additive": 21090.1,
+        "holt_winters_multiplicative": 18577.2,
+        "sarima": 19717.5
+      },
+      {
+        "month": "2026-02",
+        "actual": 20874.0,
+        "seasonal_naive": 19221.0,
+        "holt_winters_additive": 22782.0,
+        "holt_winters_multiplicative": 20809.5,
+        "sarima": 21519.3
+      },
+      {
+        "month": "2026-03",
+        "actual": 24984.0,
+        "seasonal_naive": 23360.0,
+        "holt_winters_additive": 25198.3,
+        "holt_winters_multiplicative": 24000.3,
+        "sarima": 24983.6
+      },
+      {
+        "month": "2026-04",
+        "actual": 24191.0,
+        "seasonal_naive": 23179.0,
+        "holt_winters_additive": 23451.1,
+        "holt_winters_multiplicative": 23005.7,
+        "sarima": 24427.2
+      },
+      {
+        "month": "2026-05",
+        "actual": 27373.0,
+        "seasonal_naive": 26171.0,
+        "holt_winters_additive": 25853.1,
+        "holt_winters_multiplicative": 25218.7,
+        "sarima": 27170.5
+      },
+      {
+        "month": "2026-06",
+        "actual": 24586.0,
+        "seasonal_naive": 23399.0,
+        "holt_winters_additive": 25356.1,
+        "holt_winters_multiplicative": 23630.9,
+        "sarima": 25033.9
+      },
+      {
+        "month": "2026-07",
+        "actual": 26161.0,
+        "seasonal_naive": 25024.0,
+        "holt_winters_additive": 26665.3,
+        "holt_winters_multiplicative": 24336.5,
+        "sarima": 25770.7
+      },
+      {
+        "month": "2026-08",
+        "actual": 27309.0,
+        "seasonal_naive": 26435.0,
+        "holt_winters_additive": 28082.8,
+        "holt_winters_multiplicative": 25840.0,
+        "sarima": 27224.7
+      },
+      {
+        "month": "2026-09",
+        "actual": 23571.0,
+        "seasonal_naive": 22369.0,
+        "holt_winters_additive": 25597.1,
+        "holt_winters_multiplicative": 22609.3,
+        "sarima": 23580.6
+      },
+      {
+        "month": "2026-10",
+        "actual": 25718.0,
+        "seasonal_naive": 24528.0,
+        "holt_winters_additive": 27171.0,
+        "holt_winters_multiplicative": 24105.4,
+        "sarima": 25340.9
+      },
+      {
+        "month": "2026-11",
+        "actual": 29878.0,
+        "seasonal_naive": 28902.0,
+        "holt_winters_additive": 30944.5,
+        "holt_winters_multiplicative": 28199.8,
+        "sarima": 29464.6
+      }
+    ],
+    "study_monthly": [
+      {
+        "month": "2023-01",
+        "sales": 17604.0
+      },
+      {
+        "month": "2023-02",
+        "sales": 18965.0
+      },
+      {
+        "month": "2023-03",
+        "sales": 22550.0
+      },
+      {
+        "month": "2023-04",
+        "sales": 22340.0
+      },
+      {
+        "month": "2023-05",
+        "sales": 23966.0
+      },
+      {
+        "month": "2023-06",
+        "sales": 22397.0
+      },
+      {
+        "month": "2023-07",
+        "sales": 22924.0
+      },
+      {
+        "month": "2023-08",
+        "sales": 24500.0
+      },
+      {
+        "month": "2023-09",
+        "sales": 21445.0
+      },
+      {
+        "month": "2023-10",
+        "sales": 21990.0
+      },
+      {
+        "month": "2023-11",
+        "sales": 26116.0
+      },
+      {
+        "month": "2023-12",
+        "sales": 37253.0
+      },
+      {
+        "month": "2024-01",
+        "sales": 17405.0
+      },
+      {
+        "month": "2024-02",
+        "sales": 19902.0
+      },
+      {
+        "month": "2024-03",
+        "sales": 22718.0
+      },
+      {
+        "month": "2024-04",
+        "sales": 21804.0
+      },
+      {
+        "month": "2024-05",
+        "sales": 24934.0
+      },
+      {
+        "month": "2024-06",
+        "sales": 22850.0
+      },
+      {
+        "month": "2024-07",
+        "sales": 23110.0
+      },
+      {
+        "month": "2024-08",
+        "sales": 24671.0
+      },
+      {
+        "month": "2024-09",
+        "sales": 20888.0
+      },
+      {
+        "month": "2024-10",
+        "sales": 22871.0
+      },
+      {
+        "month": "2024-11",
+        "sales": 26942.0
+      },
+      {
+        "month": "2024-12",
+        "sales": 37096.0
+      },
+      {
+        "month": "2025-01",
+        "sales": 18203.0
+      },
+      {
+        "month": "2025-02",
+        "sales": 19221.0
+      },
+      {
+        "month": "2025-03",
+        "sales": 23360.0
+      },
+      {
+        "month": "2025-04",
+        "sales": 23179.0
+      },
+      {
+        "month": "2025-05",
+        "sales": 26171.0
+      },
+      {
+        "month": "2025-06",
+        "sales": 23399.0
+      },
+      {
+        "month": "2025-07",
+        "sales": 25024.0
+      },
+      {
+        "month": "2025-08",
+        "sales": 26435.0
+      },
+      {
+        "month": "2025-09",
+        "sales": 22369.0
+      },
+      {
+        "month": "2025-10",
+        "sales": 24528.0
+      },
+      {
+        "month": "2025-11",
+        "sales": 28902.0
+      },
+      {
+        "month": "2025-12",
+        "sales": 39105.0
+      }
+    ]
+  },
+  "transactions": {
+    "source": "Stratum (2026). Synthetic retail orders released CC0 for statistics practice, joined to the published store table. Not a real company's ledger. Apparel and Footwear orders only.",
+    "window": "2023-01-01 to 2024-12-28",
+    "n_orders": 8913,
+    "n_stores": 20,
+    "units": 17185,
+    "revenue": 887723.89,
+    "mean_units": 1.928,
+    "mean_revenue": 99.6,
+    "mean_list_price": 55.64,
+    "mean_discount_pct": 6.8,
+    "categories": [
+      {
+        "category": "Apparel",
+        "orders": 5510,
+        "units": 10653,
+        "revenue": 414754.22,
+        "share_orders": 61.82,
+        "share_units": 61.99,
+        "share_revenue": 46.72,
+        "avg_list_price": 41.75,
+        "avg_discount": 6.72
+      },
+      {
+        "category": "Footwear",
+        "orders": 3403,
+        "units": 6532,
+        "revenue": 472969.67,
+        "share_orders": 38.18,
+        "share_units": 38.01,
+        "share_revenue": 53.28,
+        "avg_list_price": 78.12,
+        "avg_discount": 6.94
+      }
+    ],
+    "channels": [
+      {
+        "channel": "In-Store",
+        "orders": 5418,
+        "units": 10402,
+        "revenue": 539718.23,
+        "share_revenue": 60.8,
+        "mean_units": 1.92,
+        "mean_revenue": 99.62
+      },
+      {
+        "channel": "Online",
+        "orders": 3495,
+        "units": 6783,
+        "revenue": 348005.66,
+        "share_revenue": 39.2,
+        "mean_units": 1.941,
+        "mean_revenue": 99.57
+      }
+    ],
+    "regions": [
+      {
+        "region": "Northeast",
+        "orders": 3063,
+        "units": 5953,
+        "revenue": 305582.43,
+        "share": 34.42,
+        "stores": 6,
+        "revenue_per_store": 50930.4
+      },
+      {
+        "region": "South",
+        "orders": 2466,
+        "units": 4661,
+        "revenue": 240654.14,
+        "share": 27.11,
+        "stores": 6,
+        "revenue_per_store": 40109.02
+      },
+      {
+        "region": "Midwest",
+        "orders": 1755,
+        "units": 3418,
+        "revenue": 176887.4,
+        "share": 19.93,
+        "stores": 4,
+        "revenue_per_store": 44221.85
+      },
+      {
+        "region": "West",
+        "orders": 1629,
+        "units": 3153,
+        "revenue": 164599.92,
+        "share": 18.54,
+        "stores": 4,
+        "revenue_per_store": 41149.98
+      }
+    ],
+    "store_types": [
+      {
+        "store_type": "Flagship",
+        "orders": 1675,
+        "units": 3253,
+        "revenue": 166706.07,
+        "share": 18.78,
+        "stores": 2,
+        "revenue_per_store": 83353.04
+      },
+      {
+        "store_type": "Outlet",
+        "orders": 2933,
+        "units": 5607,
+        "revenue": 287908.65,
+        "share": 32.43,
+        "stores": 9,
+        "revenue_per_store": 31989.85
+      },
+      {
+        "store_type": "Standard",
+        "orders": 4305,
+        "units": 8325,
+        "revenue": 433109.17,
+        "share": 48.79,
+        "stores": 9,
+        "revenue_per_store": 48123.24
+      }
+    ],
+    "discounts": [
+      {
+        "discount": 0.0,
+        "label": "0%",
+        "orders": 5340,
+        "order_share": 59.91,
+        "units": 10223,
+        "mean_units": 1.914,
+        "revenue": 566960.38,
+        "mean_revenue": 106.17,
+        "mean_list_price": 55.57
+      },
+      {
+        "discount": 0.1,
+        "label": "10%",
+        "orders": 1791,
+        "order_share": 20.09,
+        "units": 3523,
+        "mean_units": 1.967,
+        "revenue": 176429.17,
+        "mean_revenue": 98.51,
+        "mean_list_price": 55.79
+      },
+      {
+        "discount": 0.2,
+        "label": "20%",
+        "orders": 1073,
+        "order_share": 12.04,
+        "units": 2025,
+        "mean_units": 1.887,
+        "revenue": 87647.21,
+        "mean_revenue": 81.68,
+        "mean_list_price": 54.66
+      },
+      {
+        "discount": 0.3,
+        "label": "30%",
+        "orders": 709,
+        "order_share": 7.95,
+        "units": 1414,
+        "mean_units": 1.994,
+        "revenue": 56687.13,
+        "mean_revenue": 79.95,
+        "mean_list_price": 57.2
+      }
+    ],
+    "stores": [
+      {
+        "store_id": "S011",
+        "name": "Newark Flagship",
+        "region": "Northeast",
+        "type": "Flagship",
+        "orders": 825,
+        "revenue": 83374.39,
+        "share": 9.39,
+        "cum_share": 9.39
+      },
+      {
+        "store_id": "S010",
+        "name": "Boston Flagship",
+        "region": "Northeast",
+        "type": "Flagship",
+        "orders": 850,
+        "revenue": 83331.68,
+        "share": 9.39,
+        "cum_share": 18.78
+      },
+      {
+        "store_id": "S006",
+        "name": "Columbus Standard",
+        "region": "Midwest",
+        "type": "Standard",
+        "orders": 492,
+        "revenue": 50978.61,
+        "share": 5.74,
+        "cum_share": 24.52
+      },
+      {
+        "store_id": "S017",
+        "name": "Atlanta Standard",
+        "region": "South",
+        "type": "Standard",
+        "orders": 498,
+        "revenue": 50364.81,
+        "share": 5.67,
+        "cum_share": 30.2
+      },
+      {
+        "store_id": "S015",
+        "name": "Austin Standard",
+        "region": "South",
+        "type": "Standard",
+        "orders": 494,
+        "revenue": 50332.03,
+        "share": 5.67,
+        "cum_share": 35.86
+      },
+      {
+        "store_id": "S008",
+        "name": "Minneapolis Standard",
+        "region": "Midwest",
+        "type": "Standard",
+        "orders": 510,
+        "revenue": 49622.46,
+        "share": 5.59,
+        "cum_share": 41.45
+      },
+      {
+        "store_id": "S004",
+        "name": "Phoenix Standard",
+        "region": "West",
+        "type": "Standard",
+        "orders": 486,
+        "revenue": 48235.3,
+        "share": 5.43,
+        "cum_share": 46.89
+      },
+      {
+        "store_id": "S019",
+        "name": "Tampa Standard",
+        "region": "South",
+        "type": "Standard",
+        "orders": 503,
+        "revenue": 47447.45,
+        "share": 5.34,
+        "cum_share": 52.23
+      },
+      {
+        "store_id": "S014",
+        "name": "Pittsburgh Standard",
+        "region": "Northeast",
+        "type": "Standard",
+        "orders": 454,
+        "revenue": 46665.63,
+        "share": 5.26,
+        "cum_share": 57.49
+      },
+      {
+        "store_id": "S002",
+        "name": "Portland Standard",
+        "region": "West",
+        "type": "Standard",
+        "orders": 448,
+        "revenue": 45964.09,
+        "share": 5.18,
+        "cum_share": 62.67
+      },
+      {
+        "store_id": "S005",
+        "name": "Chicago Standard",
+        "region": "Midwest",
+        "type": "Standard",
+        "orders": 420,
+        "revenue": 43498.79,
+        "share": 4.9,
+        "cum_share": 67.57
+      },
+      {
+        "store_id": "S003",
+        "name": "San Jose Outlet",
+        "region": "West",
+        "type": "Outlet",
+        "orders": 359,
+        "revenue": 36209.17,
+        "share": 4.08,
+        "cum_share": 71.65
+      },
+      {
+        "store_id": "S001",
+        "name": "Seattle Outlet",
+        "region": "West",
+        "type": "Outlet",
+        "orders": 336,
+        "revenue": 34191.36,
+        "share": 3.85,
+        "cum_share": 75.5
+      },
+      {
+        "store_id": "S018",
+        "name": "Nashville Outlet",
+        "region": "South",
+        "type": "Outlet",
+        "orders": 336,
+        "revenue": 33362.13,
+        "share": 3.76,
+        "cum_share": 79.26
+      },
+      {
+        "store_id": "S007",
+        "name": "Minneapolis Outlet",
+        "region": "Midwest",
+        "type": "Outlet",
+        "orders": 333,
+        "revenue": 32787.54,
+        "share": 3.69,
+        "cum_share": 82.95
+      },
+      {
+        "store_id": "S013",
+        "name": "Pittsburgh Outlet",
+        "region": "Northeast",
+        "type": "Outlet",
+        "orders": 323,
+        "revenue": 32528.84,
+        "share": 3.66,
+        "cum_share": 86.61
+      },
+      {
+        "store_id": "S009",
+        "name": "Boston Outlet",
+        "region": "Northeast",
+        "type": "Outlet",
+        "orders": 334,
+        "revenue": 31132.52,
+        "share": 3.51,
+        "cum_share": 90.12
+      },
+      {
+        "store_id": "S016",
+        "name": "Austin Outlet",
+        "region": "South",
+        "type": "Outlet",
+        "orders": 321,
+        "revenue": 29806.15,
+        "share": 3.36,
+        "cum_share": 93.48
+      },
+      {
+        "store_id": "S020",
+        "name": "Tampa Outlet",
+        "region": "South",
+        "type": "Outlet",
+        "orders": 314,
+        "revenue": 29341.57,
+        "share": 3.31,
+        "cum_share": 96.78
+      },
+      {
+        "store_id": "S012",
+        "name": "Newark Outlet",
+        "region": "Northeast",
+        "type": "Outlet",
+        "orders": 277,
+        "revenue": 28549.37,
+        "share": 3.22,
+        "cum_share": 100.0
+      }
+    ],
+    "top5_revenue_share": 35.86,
+    "top_store": {
+      "name": "Newark Flagship",
+      "revenue": 83374.39,
+      "share": 9.39
+    },
+    "promo_order_share": 40.09,
+    "promo_unit_share": 40.51,
+    "promo_revenue_share": 36.13,
+    "discount_unit_lift_30_vs_0": 4.18,
+    "discount_revenue_lift_30_vs_0": -24.69,
+    "mean_units_0": 1.914,
+    "mean_units_30": 1.994,
+    "mean_revenue_0": 106.17,
+    "mean_revenue_30": 79.95,
+    "tests": {
+      "kruskal_region_revenue": {
+        "stat": 4.27,
+        "p": 0.2336138771854702
+      },
+      "mannwhitney_channel_units": {
+        "stat": 9386780.0,
+        "p": 0.4604692676545106
+      },
+      "kruskal_discount_units": {
+        "stat": 7.12,
+        "p": 0.06831888049449689
+      },
+      "mannwhitney_category_revenue": {
+        "stat": 4607339.5,
+        "p": 0.0
+      },
+      "anova_discount_units": {
+        "f": 2.11,
+        "p": 0.0966716341248595,
+        "eta_sq": 0.0007
+      },
+      "spearman_discount_units": {
+        "rho": 0.015,
+        "p": 0.1466009085555581
+      },
+      "spearman_netprice_units": {
+        "rho": -0.01,
+        "p": 0.3385634430140658
+      }
+    },
+    "regression_units": {
+      "n": 8913,
+      "r_squared": 0.0035,
+      "adj_r_squared": 0.0015,
+      "discount": {
+        "coef": 0.1448,
+        "se": 0.1285,
+        "t": 1.13,
+        "p": 0.25965982043820535,
+        "ci_low": -0.107,
+        "ci_high": 0.3966
+      },
+      "unit_price": {
+        "coef": -0.0007,
+        "se": 0.0008,
+        "t": -0.92,
+        "p": 0.35727095721628344,
+        "ci_low": -0.0023,
+        "ci_high": 0.0008
+      },
+      "effect_10pp": 0.014,
+      "effect_30pp": 0.043
+    },
+    "regression_revenue": {
+      "n": 8913,
+      "r_squared": 0.2983,
+      "discount": {
+        "coef": -101.9938,
+        "se": 6.4386,
+        "t": -15.84,
+        "p": 1.6244043141883664e-56,
+        "ci_low": -114.6132,
+        "ci_high": -89.3743
+      },
+      "unit_price": {
+        "coef": 1.7472,
+        "se": 0.0527,
+        "t": 33.17,
+        "p": 2.9985277807094955e-241,
+        "ci_low": 1.644,
+        "ci_high": 1.8505
+      },
+      "effect_10pp": -10.2,
+      "effect_30pp": -30.6
+    },
+    "txn_seasonal_index": {
+      "January": 81.8,
+      "February": 80.9,
+      "March": 88.1,
+      "April": 93.7,
+      "May": 109.5,
+      "June": 99.1,
+      "July": 91.2,
+      "August": 102.5,
+      "September": 90.9,
+      "October": 101.7,
+      "November": 126.4,
+      "December": 134.1
+    },
+    "monthly": [
+      {
+        "month": "2023-01",
+        "orders": 291,
+        "units": 565,
+        "revenue": 29325.9
+      },
+      {
+        "month": "2023-02",
+        "orders": 279,
+        "units": 553,
+        "revenue": 28060.77
+      },
+      {
+        "month": "2023-03",
+        "orders": 331,
+        "units": 620,
+        "revenue": 32281.75
+      },
+      {
+        "month": "2023-04",
+        "orders": 378,
+        "units": 716,
+        "revenue": 35510.52
+      },
+      {
+        "month": "2023-05",
+        "orders": 394,
+        "units": 798,
+        "revenue": 40830.28
+      },
+      {
+        "month": "2023-06",
+        "orders": 351,
+        "units": 636,
+        "revenue": 32587.13
+      },
+      {
+        "month": "2023-07",
+        "orders": 327,
+        "units": 664,
+        "revenue": 34366.62
+      },
+      {
+        "month": "2023-08",
+        "orders": 335,
+        "units": 680,
+        "revenue": 36118.11
+      },
+      {
+        "month": "2023-09",
+        "orders": 372,
+        "units": 680,
+        "revenue": 33442.0
+      },
+      {
+        "month": "2023-10",
+        "orders": 389,
+        "units": 733,
+        "revenue": 37990.8
+      },
+      {
+        "month": "2023-11",
+        "orders": 479,
+        "units": 901,
+        "revenue": 47862.82
+      },
+      {
+        "month": "2023-12",
+        "orders": 534,
+        "units": 1006,
+        "revenue": 51972.38
+      },
+      {
+        "month": "2024-01",
+        "orders": 279,
+        "units": 575,
+        "revenue": 31163.15
+      },
+      {
+        "month": "2024-02",
+        "orders": 318,
+        "units": 610,
+        "revenue": 31782.13
+      },
+      {
+        "month": "2024-03",
+        "orders": 309,
+        "units": 621,
+        "revenue": 32926.43
+      },
+      {
+        "month": "2024-04",
+        "orders": 333,
+        "units": 657,
+        "revenue": 33834.08
+      },
+      {
+        "month": "2024-05",
+        "orders": 381,
+        "units": 760,
+        "revenue": 40199.95
+      },
+      {
+        "month": "2024-06",
+        "orders": 396,
+        "units": 787,
+        "revenue": 40753.14
+      },
+      {
+        "month": "2024-07",
+        "orders": 354,
+        "units": 657,
+        "revenue": 33091.97
+      },
+      {
+        "month": "2024-08",
+        "orders": 383,
+        "units": 769,
+        "revenue": 39675.01
+      },
+      {
+        "month": "2024-09",
+        "orders": 374,
+        "units": 646,
+        "revenue": 33836.78
+      },
+      {
+        "month": "2024-10",
+        "orders": 377,
+        "units": 721,
+        "revenue": 37265.38
+      },
+      {
+        "month": "2024-11",
+        "orders": 462,
+        "units": 906,
+        "revenue": 45626.01
+      },
+      {
+        "month": "2024-12",
+        "orders": 487,
+        "units": 924,
+        "revenue": 47220.78
+      }
+    ]
+  }
+}
